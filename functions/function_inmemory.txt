@@ -1,0 +1,14 @@
+//we have two types of memory:
+-Stack
+used for static allocation.
+:::: stack of books
+
+-Heap memory
+used for dynamic memory
+
+3 things to remeber:
+1. all functions will occupy memory in stack as stack frame
+2. when we call a function then it will direectly goes to stack memory
+3. with all the logics the variables of functions will goest exctly as it is in function
+
+
